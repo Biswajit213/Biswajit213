@@ -1,5 +1,33 @@
 # 💫 About Me:
-I am student of Maulana Abul Kalam university.<br>I am a web developer.<br>i am creating user frienly interface.<br>
+I am a Frontend Developer with 1+ year of hands-on experience
+building responsive web applications using React, Firebase, and
+Python. I have shipped production projects including real-time
+task management apps and data-driven dashboards, serving 50+
+users with optimized performance and clean code.
+
+My technical stack includes JavaScript (ES6+), React, HTML5,
+CSS3, Firebase, MongoDB, REST APIs, and Git. I specialize in
+turning designs into pixel-perfect, responsive interfaces and
+integrating backend services for full-stack functionality. I
+also bring a data analytics edge through Tableau, Python
+Pandas, and business intelligence visualization — skills I
+validated through Deloitte and Tata virtual job simulations
+on Forage.
+
+📂 Explore my work: https://github.com/Biswajit213
+
+I am currently pursuing my BCA at Maulana Abul Kalam Azad
+University of Technology (MAKAUT), West Bengal, with expected
+graduation in 2027. My coursework spans Data Structures,
+Algorithms, Database Management Systems, Web Technologies, and
+Software Engineering.
+
+I am actively seeking full-time opportunities as a Frontend
+Developer, Web Developer, or Junior Full-Stack Developer. I am
+open to roles in Kolkata, Bangalore, Hyderabad, and remote
+positions. If you are hiring or looking to collaborate on a
+project, let's connect.
+
 
 
 ## 🌐 Socials:
